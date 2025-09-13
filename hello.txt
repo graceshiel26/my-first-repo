@@ -1,1 +1,1 @@
-"hello Git! I am Grace!"
+"Hello, Git! I am Grace"
